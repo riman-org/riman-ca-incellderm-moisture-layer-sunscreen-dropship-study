@@ -860,5 +860,9 @@
       ],
       "conclusion": "Le Solaire Hydratant INCELLDERM démontre des capacités d'hydratation supérieures dans les conditions hivernales canadiennes, notamment grâce à son complexe de Sève de Bouleau et d'AH à 8 couches. Cependant, la viabilité commerciale est actuellement compromise par un manque de transparence réglementaire et une infrastructure de soutien B2B inadéquate. Le NPS négatif indique que, bien que la chimie du produit soit solide, la stratégie de mise sur le marché ne répond pas aux angoisses spécifiques des planificateurs indépendants opérant sans engagements de stock. Le succès au Canada nécessite une approche à double voie : renforcer la communication clinique pour contrer la domination de La Roche-Posay et mettre en œuvre des outils numériques robustes pour la visibilité des stocks en temps réel et la clarté des commissions."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
